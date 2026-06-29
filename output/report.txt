@@ -1,0 +1,16 @@
+=== Smart Resume Analyser ===
+
+Skills Found:
+-Python
+-SQL
+-Excel
+-Data Science
+
+Resume Score: 44/100
+
+Missing Skills:
+-Java
+-HTML
+-CSS
+-JavaScript
+-Machine Learning
