@@ -1,17 +1,25 @@
-def read_resume():
+from PyPDF2 import PdfReader
 
-    try:
+def read_resume(file):
 
-        file = open("data/resume.txt", "r")
+    if file.filename.endswith(".txt"):
 
-        resume = file.read()
-
-        file.close()
+        resume = file.read().decode("utf-8")
 
         return resume
 
-    except FileNotFoundError:
+    elif file.filename.endswith(".pdf"):
 
-        print("Error:resume.txt file not found!" )
+        reader = PdfReader(file)
+
+        resume = ""
+
+        for page in reader.pages:
+
+            resume += page.extract_text()
+
+        return resume
+
+    else:
 
         return ""

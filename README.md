@@ -1,30 +1,38 @@
-# Smart Resume Analyzer
+# Smart Resume Analyzer 🚀
 
 ## Project Description
+Smart Resume Analyzer is a Flask-based web application that analyzes resumes and gives:
 
-Smart Resume Analyzer is a Python project that analyzes a resume and identifies technical skills. It calculates a resume score, finds missing skills, generates suggestions, and creates a report.
+- Resume Score
+- ATS Score
+- Skill Match Percentage
+- Required Skills by Job Role
+- Missing Skills
+- Suggestions to improve resume
+
+---
 
 ## Features
 
-- Read resume from a text file
-- Detect technical skills
-- Calculate resume score
-- Find missing skills
-- Suggest improvements
-- Generate a report
+✔ Resume Upload (PDF/Text)  
+✔ Job Role Selection  
+✔ Skill Extraction  
+✔ Role-based Matching  
+✔ ATS Score Calculation  
+✔ Download Report  
 
-## Technologies Used
+---
+
+## Tech Stack
 
 - Python
-- Git
-- GitHub
+- Flask
+- HTML
+- CSS
+
+---
 
 ## How to Run
 
 ```bash
-py src/main.py
-```
-
-## Author
-
-Prabhavathy
+py app.py
